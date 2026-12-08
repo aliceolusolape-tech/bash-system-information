@@ -62,7 +62,9 @@ Alice Olusolape Ilori
 
 ## Platform
 Kali Linux
-
+ 
 ## Project Evidence
 
-![System Information Script Output](system-info-output.png)
+The screenshot below shows the successful execution of the Bash system information script.
+
+![System Information Output](evidence/system-info-output.png)
