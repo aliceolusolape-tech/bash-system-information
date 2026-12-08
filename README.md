@@ -62,3 +62,7 @@ Alice Olusolape Ilori
 
 ## Platform
 Kali Linux
+
+## Project Evidence
+
+![System Information Script Output](system-info-output.png)
